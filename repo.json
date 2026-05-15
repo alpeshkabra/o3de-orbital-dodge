@@ -1,0 +1,31 @@
+{
+  "repo_name": "o3de-orbital-dodge",
+  "origin": "https://github.com/alpeshkabra/o3de-orbital-dodge",
+  "summary": "Remote O3DE repository metadata for the Orbital Dodge O3DE script-only game.",
+  "last_updated": "2026-05-15",
+  "projects": [
+    {
+      "project_name": "OrbitalDodgeO3DE",
+      "display_name": "Orbital Dodge O3DE",
+      "version": "0.1.0",
+      "project_id": "{0D7F2971-B1D5-4E56-A84E-D80F9BFAE1F0}",
+      "compatible_engines": [
+        "o3de>=24.09.0"
+      ],
+      "canonical_tags": [
+        "Project"
+      ],
+      "user_tags": [
+        "Game",
+        "Lua",
+        "ScriptOnly",
+        "O3DE"
+      ],
+      "summary": "A compact script-only O3DE lane dodging game built with Lua gameplay logic.",
+      "license": "MIT; see LICENSE.",
+      "download_source_uri": "https://github.com/alpeshkabra/o3de-orbital-dodge/archive/refs/heads/main.zip",
+      "source_control_uri": "https://github.com/alpeshkabra/o3de-orbital-dodge.git",
+      "source_control_ref": "main"
+    }
+  ]
+}

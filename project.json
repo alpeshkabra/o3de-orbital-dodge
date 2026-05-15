@@ -1,0 +1,40 @@
+{
+  "project_name": "OrbitalDodgeO3DE",
+  "display_name": "Orbital Dodge O3DE",
+  "version": "0.1.0",
+  "project_id": "{0D7F2971-B1D5-4E56-A84E-D80F9BFAE1F0}",
+  "engine": "o3de",
+  "compatible_engines": [
+    "o3de>=24.09.0"
+  ],
+  "engine_api_dependencies": [],
+  "external_subdirectories": [],
+  "canonical_tags": [
+    "Project"
+  ],
+  "user_tags": [
+    "Game",
+    "Lua",
+    "ScriptOnly",
+    "O3DE"
+  ],
+  "summary": "A compact script-only O3DE lane dodging game built with Lua gameplay logic.",
+  "origin": "https://github.com/alpeshkabra/o3de-orbital-dodge",
+  "license": "MIT; see LICENSE.",
+  "script_only": true,
+  "gem_names": [
+    "Atom",
+    "Atom_AtomBridge",
+    "Atom_Bootstrap",
+    "Atom_Feature_Common",
+    "Atom_LyIntegration",
+    "CameraFramework",
+    "LmbrCentral",
+    "LyShine",
+    "PhysX",
+    "ScriptCanvas",
+    "StartingPointCamera",
+    "StartingPointInput",
+    "WhiteBox"
+  ]
+}

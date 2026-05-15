@@ -1,0 +1,23 @@
+# O3DE generated data
+build/
+Cache/
+AssetCache/
+BinTemp/
+install/
+user/
+User/
+Registry/user/
+
+# Logs and local diagnostics
+*.log
+*.tmp
+*.bak
+
+# IDE and OS noise
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini

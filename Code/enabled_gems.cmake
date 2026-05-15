@@ -1,0 +1,15 @@
+set(ENABLED_GEMS
+    Atom
+    Atom_AtomBridge
+    Atom_Bootstrap
+    Atom_Feature_Common
+    Atom_LyIntegration
+    CameraFramework
+    LmbrCentral
+    LyShine
+    PhysX
+    ScriptCanvas
+    StartingPointCamera
+    StartingPointInput
+    WhiteBox
+)
